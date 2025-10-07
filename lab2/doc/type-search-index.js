@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI304.Sydoruk.lab2","l":"Laces"},{"p":"KI304.Sydoruk.lab2","l":"Logger"},{"p":"KI304.Sydoruk.lab2","l":"Shoes"},{"p":"KI304.Sydoruk.lab2","l":"ShoesDriver"},{"p":"KI304.Sydoruk.lab2","l":"Sole"},{"p":"KI304.Sydoruk.lab2","l":"Upper"}];updateSearchResults();
