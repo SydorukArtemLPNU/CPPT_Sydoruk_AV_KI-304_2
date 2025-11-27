@@ -1,5 +1,8 @@
 package KI304.Sydoruk.lab1;
+<<<<<<< HEAD
 
+=======
+>>>>>>> 54018c7cbfb2b47fd19581bc72bbdb2a31f9998a
 import java.io.FileWriter;
 import java.io.IOException;
 import java.util.Scanner;
