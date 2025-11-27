@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"KI304.Sydoruk.lab4","l":"EquationsApp"},{"p":"KI304.Sydoruk.lab4","l":"ExpressionCalculator"}];updateSearchResults();
